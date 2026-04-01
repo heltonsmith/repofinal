@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helton Smith | Ingeniero Informático & Analista de Datos</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        softBlue: '#F0F4FF',
+                        softLavender: '#F3F0FF',
+                        softPink: '#FFF0F5',
+                        darkText: '#1A1A1A',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-white text-darkText font-sans selection:bg-softBlue scroll-smooth">
+
+    <!-- Header Navigation -->
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 py-6 px-8 flex justify-between items-center">
+        <a href="#" class="text-xl font-bold tracking-tight">Helton Smith</a>
+        <nav class="hidden md:flex space-x-12 text-sm font-medium uppercase tracking-widest">
+            <a href="#work" class="hover:text-gray-500 transition-colors">Proyectos</a>
+            <a href="#about" class="hover:text-gray-500 transition-colors">Sobre Mí</a>
+            <a href="#contact" class="hover:text-gray-500 transition-colors">Contacto</a>
+            <a href="#" class="border-b border-darkText pb-1 hover:text-gray-500 hover:border-gray-500 transition-all">CV</a>
+        </nav>
+        <button class="md:hidden">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </header>
+
+    <main class="pt-32">
+        <!-- Hero Section -->
+        <section class="max-w-6xl mx-auto px-8 py-20 text-center md:text-left">
+            <h1 class="text-5xl md:text-8xl font-bold font-display leading-[1.1] mb-12 reveal">
+                Ingeniero en Informática y <span class="italic font-light">Analista de Datos</span> en Santiago.
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-500 max-w-2xl font-light reveal">
+                Magíster en Full Stack con enfoque en la extracción de conocimiento mediante Python y Power BI para potenciar la toma de decisiones.
+            </p>
+        </section>
+
+        <!-- Work / Projects Section -->
+        <section id="work" class="max-w-7xl mx-auto px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Project 1 -->
+                <div class="group reveal cursor-pointer">
+                    <div class="bg-softLavender rounded-3xl p-12 transition-transform duration-500 group-hover:scale-[1.02]">
+                        <img src="img/projects/python_analysis.png" alt="Python Data Analysis" class="w-full h-auto rounded-xl shadow-lg">
+                    </div>
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-bold underline underline-offset-8 decoration-1 mb-2">Análisis de Datos con Python</h3>
+                        <p class="text-gray-500">Modelos predictivos y limpieza de datos estructurados utilizando Pandas y Scikit-learn.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group reveal cursor-pointer">
+                    <div class="bg-softBlue rounded-3xl p-12 transition-transform duration-500 group-hover:scale-[1.02]">
+                        <img src="img/projects/power_bi.png" alt="Power BI Dashboards" class="w-full h-auto rounded-xl shadow-lg">
+                    </div>
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-bold underline underline-offset-8 decoration-1 mb-2">Dashboards en Power BI</h3>
+                        <p class="text-gray-500">Visualización de KPis críticos y automatización de reportes empresariales con DAX.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me & Skills Section -->
+        <section id="about" class="max-w-5xl mx-auto px-8 py-32 grid md:grid-cols-2 gap-20">
+            <div class="reveal">
+                <h2 class="text-4xl font-bold mb-12">Experiencia & Formación</h2>
+                <div class="space-y-8 text-lg text-gray-600 font-light leading-relaxed">
+                    <p>Soy Ingeniero en Informática con un Magíster en Full Stack, lo que me permite entender el ciclo completo de vida del software, desde el código hasta la infraestructura de datos.</p>
+                    <p>Mi especialidad radica en transformar datos complejos en respuestas visuales accionables, optimizando procesos de búsqueda laboral y eficiencia operativa.</p>
+                </div>
+            </div>
+            
+            <div class="space-y-12 reveal">
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">Hard Skills</h4>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">Python</span>
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">Pandas / NumPy</span>
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">Power BI (DAX)</span>
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">SQL Server / PostgreSQL</span>
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">API Development</span>
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">Machine Learning</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">Soft Skills</h4>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">Análisis Crítico</span>
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">Comunicación Visual</span>
+                        <span class="px-4 py-2 border border-gray-200 rounded-full text-sm">Resolución de Problemas</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-gray-50 py-32 px-8">
+            <div class="max-w-4xl mx-auto text-center reveal">
+                <h2 class="text-5xl font-bold mb-12">Hablemos de tus datos.</h2>
+                <p class="text-2xl text-gray-500 mb-16 font-light">¿Tienes un proyecto en mente? Escríbeme y hagámoslo realidad.</p>
+                
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-6 md:space-y-0 md:space-x-12">
+                    <a href="mailto:heltonsmith@hotmail.com" class="text-xl font-medium border-b-2 border-darkText pb-2 hover:text-gray-500 hover:border-gray-500 transition-all">heltonsmith@hotmail.com</a>
+                    <a href="tel:+56986920235" class="text-xl font-medium border-b-2 border-darkText pb-2 hover:text-gray-500 hover:border-gray-500 transition-all">+56 9 8692 0235</a>
+                </div>
+
+                <div class="mt-20 flex justify-center space-x-10 text-gray-400">
+                    <a href="https://github.com/heltonsmith" class="hover:text-darkText transition-colors">GitHub</a>
+                    <a href="https://www.linkedin.com/in/heltonsmith/" class="hover:text-darkText transition-colors">LinkedIn</a>
+                </div>
+                <p class="mt-20 text-gray-400 text-sm">Santiago, Chile. 2026</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
